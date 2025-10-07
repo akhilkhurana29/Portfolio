@@ -1,0 +1,7 @@
+venv
+
+#environment variable 
+.env
+
+#extra file
+main.py
